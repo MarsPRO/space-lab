@@ -18,3 +18,5 @@ jobs:
         run: npm run typecheck
       - name: Build and test
         run: npm test
+      - name: Test package installation
+        run: npm run test:package

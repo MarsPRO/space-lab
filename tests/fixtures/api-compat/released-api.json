@@ -1,0 +1,122 @@
+{
+  "version": "1.2.1",
+  "commit": "549a2590325d82a166cef2899ae7da77e2313186",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    },
+    "./config": {
+      "types": "./dist/config.d.ts",
+      "import": "./dist/config.js"
+    },
+    "./testing": {
+      "types": "./dist/runtime/scenario.d.ts",
+      "import": "./dist/runtime/scenario.js"
+    },
+    "./renderers": {
+      "types": "./dist/renderers.d.ts",
+      "import": "./dist/renderers.js"
+    },
+    "./react": {
+      "types": "./dist/react.d.ts",
+      "import": "./dist/react.js"
+    }
+  },
+  "symbols": {
+    ".": [
+      "ApiProp",
+      "CatalogResources",
+      "ComponentDocumentation",
+      "Control",
+      "EngineSchema",
+      "Example",
+      "ExampleContext",
+      "ExtensionPanel",
+      "ExtensionTool",
+      "GlobalDefinition",
+      "GridOptions",
+      "I18nConfig",
+      "Loader",
+      "Locale",
+      "LocaleDefinition",
+      "LocaleRegistry",
+      "LocaleRegistryInput",
+      "LocalizedText",
+      "MessageDefinition",
+      "MessageSchema",
+      "NamespaceMessages",
+      "NavigationLabels",
+      "PanelContext",
+      "PlayContext",
+      "PlayFunction",
+      "Preview",
+      "Renderer",
+      "ResolvedText",
+      "SpaceLabConfig",
+      "Text",
+      "Theme",
+      "ThemePreference",
+      "Translator",
+      "Viewport",
+      "action",
+      "clearActions",
+      "createLocaleRegistry",
+      "createTranslator",
+      "defineConfig",
+      "defineExamples",
+      "domRenderer",
+      "engineSchema",
+      "getActions",
+      "logAction",
+      "resolveLocale",
+      "resolveSiteLocale",
+      "resolveText",
+      "spy"
+    ],
+    "./config": ["createSite"],
+    "./testing": [
+      "ScenarioRunner",
+      "ScenarioSnapshot",
+      "StepResult",
+      "assert",
+      "userEvent",
+      "waitFor",
+      "within"
+    ],
+    "./renderers": ["domRenderer"],
+    "./react": [
+      "ArgsProvider",
+      "ArgsTable",
+      "Canvas",
+      "Columns",
+      "DecoratorsProvider",
+      "Description",
+      "Examples",
+      "GlobalsProvider",
+      "I18nProvider",
+      "LocaleProvider",
+      "Localized",
+      "Note",
+      "PreviewProvider",
+      "PropsTable",
+      "SiteProvider",
+      "Source",
+      "ThemeProvider",
+      "Title",
+      "useArgs",
+      "useDecorators",
+      "useExampleContext",
+      "useGlobals",
+      "useI18n",
+      "useLabels",
+      "useLoaded",
+      "useLocale",
+      "useMessages",
+      "usePreview",
+      "useSite",
+      "useText",
+      "useTheme"
+    ]
+  }
+}

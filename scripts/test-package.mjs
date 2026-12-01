@@ -12,6 +12,8 @@ const files = [
   'tests/input-security.test.mjs',
   'tests/mapping-security.test.mjs',
   'tests/path-url-security.test.mjs',
+  'tests/distribution.test.mjs',
+  'tests/api-surface.test.mjs',
 ];
 
 const result = spawnSync(process.execPath, ['--test', ...files], {
