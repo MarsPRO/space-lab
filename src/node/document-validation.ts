@@ -406,7 +406,7 @@ export async function validateDocuments(
           const url = new URL(link.value, 'https://space.invalid/' + file);
           const state = new URLSearchParams(url.hash.slice(1));
           if (link.kind === 'page') {
-            // The site's authored DocLink uses this established route convention (not a new public component API).
+            // DocLink page names map to documentation route IDs.
             destination = resolveRoute(
               entries,
               link.value.startsWith('examples:')

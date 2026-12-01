@@ -42,7 +42,7 @@ function middleware(
     response: ServerResponse,
     next: (error?: unknown) => void,
   ) => {
-    // Connect ignores returned promises; each handler retains its existing error boundary.
+    // Connect does not await middleware promises.
     void handle(request, response, next);
   };
 }

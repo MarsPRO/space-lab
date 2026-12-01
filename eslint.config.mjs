@@ -8,6 +8,7 @@ import tseslint from 'typescript-eslint';
 const typedFiles = ['src/**/*.{ts,tsx}'];
 const toolingFiles = [
   'scripts/build.mjs',
+  'scripts/test-package.mjs',
   'scripts/check-support.mjs',
   'eslint.config.mjs',
   'prettier.config.mjs',
