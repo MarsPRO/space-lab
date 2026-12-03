@@ -1,0 +1,4 @@
+{
+  "extends": "../tsconfig.quality.json",
+  "include": ["**/*.tsx", "**/*.js", "../src/**/*.d.ts"]
+}

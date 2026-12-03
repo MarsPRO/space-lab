@@ -62,7 +62,7 @@ const escapeHtml = (text: string) =>
 export async function createSite(
   root: string,
   config: SpaceLabConfig,
-  outDir = 'space-lab-static',
+  outDir = 'space-lab-docs',
 ): Promise<InlineConfig> {
   const cache = resolve(root, 'node_modules/.cache/space-lab');
   const output = resolve(root, outDir);

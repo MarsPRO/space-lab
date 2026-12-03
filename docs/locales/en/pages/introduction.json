@@ -1,0 +1,15 @@
+{
+  "title": "Get started/What is Space Lab?",
+  "eyebrow": "SPACE LAB / GET STARTED",
+  "heading": "What is Space Lab?",
+  "description": "Space Lab is an npm package that builds a documentation site from Markdown and MDX text files containing headings, lists, links and code examples. Install it in your project and keep the text alongside your source code.",
+  "how.heading": "How it works",
+  "how.install": "Install the package as a development dependency. It supplies the site engine: navigation, search, page styling and code examples.",
+  "how.write": "Create your documentation files and a configuration pointing to them. Installing the package with npm does not add these files to your project.",
+  "how.run": "Start a local site to read and edit pages. When they are ready, build the site for publication.",
+  "files.heading": "Where the files live",
+  "files.source": "Source pages stay in your project. The first tutorial uses `docs/`; you can choose another folder in the configuration.",
+  "files.output": "The built site consists of HTML files, styles and JavaScript. It goes into a separate folder, `space-lab-docs/` by default, which you can rename. Publish its contents on a web server; readers do not need a continuously running Space Lab process.",
+  "examples.heading": "When to add live examples",
+  "examples.body": "For interface documentation, you can add working React or HTML and JavaScript components. They open in a separate playground. We will create the first documentation pages without them."
+}

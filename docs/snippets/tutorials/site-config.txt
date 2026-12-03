@@ -1,0 +1,7 @@
+import { defineConfig } from '@marspro/space-lab';
+
+export default defineConfig({
+  name: {{snippet:site.name|json}},
+  version: '1.0.0',
+  content: ['docs/**/*.mdx'],
+});

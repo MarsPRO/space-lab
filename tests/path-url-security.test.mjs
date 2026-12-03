@@ -9,6 +9,7 @@ import { securityFixture, http } from './security-fixture.mjs';
 import { artifactMiddleware, captureExample } from '../dist/node/visual.js';
 import { createHash } from 'node:crypto';
 import { objectValue, argsFromUrl } from '../dist/runtime/url.js';
+import { spawnSync } from 'node:child_process';
 
 const marker = 'Space Lab generated site\n';
 test('visual capture refuses existing artifact leaf links before opening Chrome', async () => {
@@ -93,6 +94,64 @@ test('output marker must be a real file with exact engine content', async () => 
     true,
   );
 });
+test('default site build preserves project docs and refuses an unrelated output folder', async () => {
+  const foreign = await securityFixture();
+  await mkdir(resolve(foreign.root, 'space-lab-docs'));
+  const foreignFile = resolve(foreign.root, 'space-lab-docs/valuable.txt');
+  await writeFile(foreignFile, 'KEEP');
+  await assert.rejects(
+    createSite(foreign.root, foreign.config),
+    /unrelated directory/,
+  );
+  assert.equal(await readFile(foreignFile, 'utf8'), 'KEEP');
+
+  const { root, config } = await securityFixture();
+  for (const directory of ['docs', 'doc']) {
+    await mkdir(resolve(root, directory));
+    await writeFile(resolve(root, directory, 'Keep.md'), '# Keep my document');
+  }
+  await mkdir(resolve(root, 'space-lab-docs'));
+  await writeFile(resolve(root, 'space-lab-docs/.space-lab-build'), marker);
+  await writeFile(
+    resolve(root, 'space-lab-docs/Old.md'),
+    '# Old generated page',
+  );
+  const site = await createSite(root, { ...config, content: ['**/*.md'] });
+  assert.equal(site.build.outDir, resolve(root, 'space-lab-docs'));
+  await writeFile(
+    resolve(root, 'space-lab.config.mjs'),
+    'export default ' + JSON.stringify({ ...config, content: ['**/*.md'] }),
+  );
+  const result = spawnSync(
+    process.execPath,
+    [resolve('dist/cli.js'), 'build'],
+    {
+      cwd: root,
+      encoding: 'utf8',
+      timeout: 60_000,
+      maxBuffer: 8 * 1024 * 1024,
+    },
+  );
+  assert.equal(
+    result.status,
+    0,
+    `${result.error ?? ''}\n${result.stdout}\n${result.stderr}`,
+  );
+  for (const directory of ['docs', 'doc'])
+    assert.equal(
+      await readFile(resolve(root, directory, 'Keep.md'), 'utf8'),
+      '# Keep my document',
+    );
+  assert.equal(
+    await readFile(resolve(root, 'space-lab-docs/.space-lab-build'), 'utf8'),
+    marker,
+  );
+  const entries = JSON.parse(
+    await readFile(resolve(root, 'space-lab-docs/index.json'), 'utf8'),
+  );
+  assert.equal(entries.length, 3);
+});
+
 test('URL args require object values and strip prototype keys at every depth', () => {
   const parse = (values) =>
     argsFromUrl(

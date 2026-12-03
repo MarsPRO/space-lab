@@ -1,0 +1,5 @@
+export const meta = { title: {{snippet:first.title|json}}, order: 0 }
+
+# {{snippet:site.name|text}}
+
+{{snippet:first.body|text}}

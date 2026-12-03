@@ -1,0 +1,6 @@
+{
+  "scripts": {
+    "docs:dev": "space-lab dev",
+    "docs:build": "space-lab build --output-dir space-lab-docs"
+  }
+}

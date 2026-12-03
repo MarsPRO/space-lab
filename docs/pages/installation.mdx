@@ -1,0 +1,41 @@
+import { Document, Text, PageHeader, Section, TOC, Continue, Code } from '../components/structure';
+import installPackage from '../snippets/installation/install-package.txt?raw';
+import installReact from '../snippets/installation/install-react.txt?raw';
+import packageScripts from '../snippets/installation/package-scripts.txt?raw';
+export const meta = { id: 'doc:docs--guide--installation', aliases: ['demo--guide--installation'], order: 1, status: 'complete' };
+
+<Document page="installation">
+  <PageHeader eyebrow={<Text k="eyebrow" />} title={<Text k="heading" />} lead={<Text k="description" />} />
+  <TOC>
+    <a href="#doc-0"><Text k="install.heading" /></a>
+    <a href="#doc-1"><Text k="react.heading" /></a>
+    <a href="#doc-2"><Text k="scripts.heading" /></a>
+  </TOC>
+  <main>
+    <Section id="doc-0" title={<Text k="install.heading" />}>
+      <p><Text k="install.body" /></p>
+      <Code syntax="bash" language={<Text k="terminal" />} value={installPackage} />
+      <p><Text k="install.option" /></p>
+    </Section>
+    <Section id="doc-1" title={<Text k="react.heading" />}>
+      <p><Text k="react.body" /></p>
+      <Code syntax="bash" language={<Text k="terminal" />} value={installReact} />
+      <p><Text k="react.option" /></p>
+    </Section>
+    <Section id="doc-2" title={<Text k="scripts.heading" />}>
+      <p><Text k="scripts.body" /></p>
+      <Code syntax="json" language={<Text k="scripts.file" />} value={packageScripts} />
+      <dl>
+        <dt><code>docs:dev</code></dt>
+        <dd><Text k="scripts.dev" /></dd>
+        <dt><code>docs:build</code></dt>
+        <dd><Text k="scripts.build" /></dd>
+        <dt><code>--output-dir</code></dt>
+        <dd><Text k="scripts.output" /></dd>
+      </dl>
+      <p><Text k="scripts.custom" /></p>
+      <p><Text k="scripts.git" /></p>
+    </Section>
+    <Continue />
+  </main>
+</Document>

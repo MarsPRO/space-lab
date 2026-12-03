@@ -1,0 +1,59 @@
+import { Document, Text, DocLink, PageHeader, Section, TOC, Continue } from '../components/structure';
+import { InterfaceLegend } from '../components/interface-legend';
+
+export const meta = { id: 'doc:docs--guide--interface', aliases: ['demo--guide--interface'], order: 3, status: 'complete' };
+
+<Document page="interface">
+  <PageHeader eyebrow={<Text k="eyebrow" />} title={<Text k="heading" />} lead={<Text k="description" />} />
+  <TOC>
+    <a href="#doc-0"><Text k="navigation.heading" /></a>
+    <a href="#doc-1"><Text k="common.heading" /></a>
+    <a href="#doc-2"><Text k="canvas.heading" /></a>
+    <a href="#doc-3"><Text k="panels.heading" /></a>
+    <a href="#doc-4"><Text k="shortcuts.heading" /></a>
+  </TOC>
+  <main>
+    <Section id="doc-0" title={<Text k="navigation.heading" />}>
+      <p><Text k="navigation.spaces" /></p>
+      <p><Text k="navigation.overview" /></p>
+      <InterfaceLegend items={['chevron', 'component', 'document', 'example']} />
+    </Section>
+    <Section id="doc-1" title={<Text k="common.heading" />}>
+      <p><Text k="common.intro" /></p>
+      <InterfaceLegend items={['search', 'menu', 'settings', 'sun', 'moon']} />
+      <p><Text k="common.theme" /></p>
+      <p><Text k="common.language" /></p>
+      <p><Text k="common.reading" /></p>
+    </Section>
+    <Section id="doc-2" title={<Text k="canvas.heading" />}>
+      <p><Text k="canvas.intro" /></p>
+      <DocLink page="examples:examples--workbench" example="Interactive" className="sl-inline-link"><Text k="canvas.open" /></DocLink>
+      <InterfaceLegend items={['refresh', 'grid', 'background', 'viewport', 'outline', 'measure', 'minus', 'plus', 'fullscreen', 'external']} />
+      <p><Text k="canvas.zoom" /></p>
+      <p><Text k="canvas.viewport" /></p>
+      <p><Text k="canvas.globals" /></p>
+    </Section>
+    <Section id="doc-3" title={<Text k="panels.heading" />}>
+      <p><Text k="panels.intro" /></p>
+      <InterfaceLegend items={['controls', 'code', 'events', 'play', 'panels', 'dock-right', 'dock-bottom', 'close']} />
+      <h3><Text k="panels.other" /></h3>
+      <dl>
+        <dt><Text k="api.name" /></dt><dd><Text k="api.description" /></dd>
+        <dt><Text k="a11y.name" /></dt><dd><Text k="a11y.description" /></dd>
+        <dt><Text k="visual.name" /></dt><dd><Text k="visual.description" /></dd>
+      </dl>
+      <p><Text k="panels.buttons" /></p>
+      <p><Text k="panels.scenario" /></p>
+    </Section>
+    <Section id="doc-4" title={<Text k="shortcuts.heading" />}>
+      <ul>
+        <li><Text k="shortcuts.search" /></li>
+        <li><Text k="shortcuts.escape" /></li>
+        <li><Text k="shortcuts.keyboard" /></li>
+        <li><Text k="shortcuts.resize" /></li>
+        <li><Text k="shortcuts.share" /></li>
+      </ul>
+    </Section>
+    <Continue />
+  </main>
+</Document>

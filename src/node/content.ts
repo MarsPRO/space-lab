@@ -204,7 +204,7 @@ export async function discoverContent(
       ignore: [
         '**/node_modules/**',
         '**/.git/**',
-        '**/space-lab-static/**',
+        '**/space-lab-docs/**',
         '**/dist/**',
       ],
     },

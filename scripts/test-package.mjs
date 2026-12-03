@@ -13,6 +13,7 @@ const files = [
   'tests/mapping-security.test.mjs',
   'tests/path-url-security.test.mjs',
   'tests/distribution.test.mjs',
+  'tests/documentation-navigation.test.mjs',
   'tests/api-surface.test.mjs',
 ];
 

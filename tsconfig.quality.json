@@ -12,9 +12,21 @@
       "space-lab/react": ["./src/react.ts"],
       "space-lab/testing": ["./src/runtime/scenario.ts"],
       "space-lab/config": ["./src/config.ts"],
-      "space-lab/renderers": ["./src/renderers.ts"]
+      "space-lab/renderers": ["./src/renderers.ts"],
+      "@marspro/space-lab": ["./src/index.ts"],
+      "@marspro/space-lab/react": ["./src/react.ts"],
+      "@marspro/space-lab/testing": ["./src/runtime/scenario.ts"],
+      "@marspro/space-lab/config": ["./src/config.ts"],
+      "@marspro/space-lab/renderers": ["./src/renderers.ts"]
     }
   },
-  "include": ["src/**/*.ts", "src/**/*.tsx"],
+  "include": [
+    "src/**/*.ts",
+    "src/**/*.tsx",
+    "docs/components/**/*.ts",
+    "docs/components/**/*.tsx",
+    "docs/data/**/*.ts",
+    "examples/**/*.tsx"
+  ],
   "exclude": ["node_modules", "dist", "**/*.generated.*", "**/__generated__/**"]
 }

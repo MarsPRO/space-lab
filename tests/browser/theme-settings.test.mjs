@@ -238,7 +238,7 @@ test(
       );
       await server.close();
       await build(site);
-      const output = resolve(root, 'space-lab-static');
+      const output = resolve(root, 'space-lab-docs');
       const staticServer = createHttpServer((request, response) => {
         const path = resolve(
           output,

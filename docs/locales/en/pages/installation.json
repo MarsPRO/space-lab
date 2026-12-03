@@ -1,0 +1,21 @@
+{
+  "title": "Get started/Install in your project",
+  "eyebrow": "SPACE LAB / GET STARTED",
+  "heading": "Install in your project",
+  "description": "You need Node.js 22.12.0 or later within version 22, or Node.js 24 or 26, and npm 10 or later. Run all commands from your project root.",
+  "terminal": "Terminal · your project root",
+  "install.heading": "1. Install the package",
+  "install.body": "Open the folder containing `package.json`. If the file does not exist yet, run `npm init -y` to create it with default settings.",
+  "install.option": "`--save-dev` saves the package in `devDependencies`: it is needed while writing and building your documentation.",
+  "react.heading": "2. Add the interface dependencies",
+  "react.body": "Space Lab uses React to display the site. Keep your existing React and React DOM versions if they are 18.3.1 or 19. Otherwise, install the dependencies below.",
+  "react.option": "`-D` is short for `--save-dev`. The `@types/react` package provides type definitions. In a PHP or HTML project, these dependencies serve the documentation site; you do not need to rewrite your application in React.",
+  "scripts.heading": "3. Add the development and build commands",
+  "scripts.body": "Add these two entries to `scripts` in your `package.json`. Keep the other commands. Create the `scripts` section if it does not exist.",
+  "scripts.file": "package.json · scripts section",
+  "scripts.dev": "Starts the local site. Run it with `npm run docs:dev`.",
+  "scripts.build": "Builds the site for publication. Run it with `npm run docs:build`.",
+  "scripts.output": "The output folder for the built site. This example uses `space-lab-docs/`; your source pages stay where they are.",
+  "scripts.custom": "To choose another name, replace `space-lab-docs` in `docs:build`, for example with `my-project-docs`. Without `--output-dir`, the default is `space-lab-docs/`.",
+  "scripts.git": "Save `package.json` and `package-lock.json` in Git. Add `node_modules/` and your chosen output folder to `.gitignore`. The package is installed; next we will create the configuration and the first page."
+}

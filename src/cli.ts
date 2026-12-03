@@ -20,7 +20,7 @@ async function loadConfig(root: string) {
 
 const [command, ...args] = process.argv.slice(2);
 const help =
-  'Space Lab\n  space-lab init\n  space-lab dev [--port 6006]\n  space-lab build [--output-dir space-lab-static]\n  space-lab test [--locale <tag>] [--interactions] [--a11y] [--visual] [--update]\n  space-lab check-i18n [--json] [--strict]\n\nConfiguration: space-lab.config.mjs';
+  'Space Lab\n  space-lab init\n  space-lab dev [--port 6006]\n  space-lab build [--output-dir space-lab-docs]\n  space-lab test [--locale <tag>] [--interactions] [--a11y] [--visual] [--update]\n  space-lab check-i18n [--json] [--strict]\n\nConfiguration: space-lab.config.mjs';
 try {
   if (command === '--version' || command === '-v') console.log(engineVersion);
   else if (!command || command === '--help') console.log(help);
@@ -89,7 +89,7 @@ try {
       const { createServer, build } = await import('vite');
       const { createSite } = await import('./config.js');
       let port = 6006,
-        output = 'space-lab-static';
+        output = 'space-lab-docs';
       for (let index = 0; index < args.length; index++) {
         const flag = args[index],
           value = args[++index];

@@ -1,0 +1,9 @@
+{
+  "site.name": "My project",
+  "first.title": "Documentation/Overview",
+  "first.body": "Project description and instructions for using it.",
+  "second.title": "Documentation/Usage",
+  "second.heading": "Usage",
+  "second.body": "Describe how to complete the main task in your project here.",
+  "second.back": "Back to overview"
+}

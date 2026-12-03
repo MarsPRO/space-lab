@@ -786,6 +786,10 @@
   overflow: auto;
   flex: 1;
 }
+.lab-inspector-content > .lab-muted {
+  margin: 0;
+  padding: 16px 14px;
+}
 .lab-inspector table {
   border-collapse: collapse;
   font-size: 12px;

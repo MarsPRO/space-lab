@@ -1,5 +1,6 @@
 # Dependencies and build output
 dist/
+space-lab-docs/
 node_modules/
 *.tgz
 *.tsbuildinfo

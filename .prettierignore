@@ -12,6 +12,8 @@
 !/prettier.config.mjs
 !/tsconfig.json
 !/tsconfig.quality.json
+!/docs/tsconfig.json
+!/examples/tsconfig.json
 **/node_modules/**
 **/dist/**
 **/.cache/**

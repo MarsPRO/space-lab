@@ -1,0 +1,7 @@
+export const meta = { title: {{snippet:second.title|json}}, order: 1 }
+
+# {{snippet:second.heading|text}}
+
+{{snippet:second.body|text}}
+
+[{{snippet:second.back|text}}](./Introduction.mdx)

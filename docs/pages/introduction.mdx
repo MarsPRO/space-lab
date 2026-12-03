@@ -1,0 +1,20 @@
+import { Document, Text, Continue } from '../components/structure';
+export const meta = { id: 'doc:docs--guide--introduction', aliases: ['demo--guide--introduction'], order: 0, status: 'complete' };
+
+<Document page="introduction" overview>
+  <p className="lab-eyebrow"><Text k="eyebrow" /></p>
+  <h1><Text k="heading" /></h1>
+  <p className="lab-lead"><Text k="description" /></p>
+  <h2><Text k="how.heading" /></h2>
+  <ol>
+    <li><Text k="how.install" /></li>
+    <li><Text k="how.write" /></li>
+    <li><Text k="how.run" /></li>
+  </ol>
+  <h2><Text k="files.heading" /></h2>
+  <p><Text k="files.source" /></p>
+  <p><Text k="files.output" /></p>
+  <h2><Text k="examples.heading" /></h2>
+  <p><Text k="examples.body" /></p>
+  <Continue />
+</Document>
