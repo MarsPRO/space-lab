@@ -1,0 +1,8 @@
+import { Image } from '@marspro/space-lab/react';
+import overview from './images/overview.png';
+
+<Image
+  src={overview}
+  alt={{snippet:image.alt|json}}
+  caption={{snippet:image.caption|json}}
+/>

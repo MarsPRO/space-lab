@@ -1,12 +1,13 @@
 import { Document, Text, PageHeader, Section, TOC, Continue, Code } from '../components/structure';
 import siteConfig from '../snippets/tutorials/site-config.txt?raw';
+import contentFolders from '../snippets/tutorials/content-folders.txt?raw';
 import firstPage from '../snippets/tutorials/first-page.txt?raw';
-import secondPage from '../snippets/tutorials/second-page.txt?raw';
-import pageLink from '../snippets/tutorials/page-link.txt?raw';
 import startSite from '../snippets/tutorials/start-site.txt?raw';
 import buildSite from '../snippets/tutorials/build-site.txt?raw';
 import previewSite from '../snippets/tutorials/preview-site.txt?raw';
-export const meta = { id: 'doc:docs--guide--writing-docs', aliases: ['demo--guide--writing-docs'], order: 2, status: 'complete' };
+import imageCode from '../snippets/tutorials/image.txt?raw';
+import { TutorialFiles, FirstDocumentationImage } from '../components/tutorial-visuals';
+export const meta = { id: 'doc:docs--guide--writing-docs', aliases: ['demo--guide--writing-docs'], order: 4, status: 'complete' };
 
 <Document page="writing-docs">
   <PageHeader eyebrow={<Text k="eyebrow" />} title={<Text k="heading" />} lead={<Text k="description" />} />
@@ -14,11 +15,12 @@ export const meta = { id: 'doc:docs--guide--writing-docs', aliases: ['demo--guid
     <a href="#doc-0"><Text k="config.heading" /></a>
     <a href="#doc-1"><Text k="first.heading" /></a>
     <a href="#doc-2"><Text k="run.heading" /></a>
-    <a href="#doc-3"><Text k="second.heading" /></a>
     <a href="#doc-4"><Text k="build.heading" /></a>
+    <a href="#images"><Text k="images.heading" /></a>
   </TOC>
   <main>
       <p><Text k="before" /></p>
+    <TutorialFiles />
     <Section id="doc-0" title={<Text k="config.heading" />}>
       <p><Text k="config.body" /></p>
       <Code syntax="javascript" language={<Text k="config.file" />} value={siteConfig} />
@@ -30,6 +32,9 @@ export const meta = { id: 'doc:docs--guide--writing-docs', aliases: ['demo--guid
         <dt><code>content</code></dt>
         <dd><Text k="config.content" /></dd>
       </dl>
+      <p><Text k="config.folders" /></p>
+      <Code syntax="javascript" language="space-lab.config.mjs" value={contentFolders} />
+      <p><Text k="config.paths" /></p>
     </Section>
     <Section id="doc-1" title={<Text k="first.heading" />}>
       <p><Text k="first.body" /></p>
@@ -46,24 +51,27 @@ export const meta = { id: 'doc:docs--guide--writing-docs', aliases: ['demo--guid
       <p><Text k="run.body" /></p>
       <Code syntax="bash" language={<Text k="terminal" />} value={startSite} />
       <p><Text k="run.result" /></p>
+      <FirstDocumentationImage />
       <p><Text k="run.edit" /></p>
-    </Section>
-    <Section id="doc-3" title={<Text k="second.heading" />}>
-      <p><Text k="second.body" /></p>
-      <Code syntax="mdx" language={<Text k="second.file" />} value={secondPage} />
-      <p><Text k="second.link" /></p>
-      <Code syntax="markdown" language={<Text k="first.file" />} value={pageLink} />
-      <p><Text k="second.result" /></p>
     </Section>
     <Section id="doc-4" title={<Text k="build.heading" />}>
       <p><Text k="build.body" /></p>
       <Code syntax="bash" language={<Text k="terminal" />} value={buildSite} />
       <p><Text k="build.result" /></p>
+      <TutorialFiles stage="build" />
       <h3><Text k="preview.heading" /></h3>
       <p><Text k="preview.body" /></p>
       <Code syntax="bash" language={<Text k="terminal" />} value={previewSite} />
       <p><Text k="preview.options" /></p>
       <p><Text k="preview.result" /></p>
+    </Section>
+    <Section id="images" title={<Text k="images.heading" />}>
+      <p><Text k="images.body" /></p>
+      <TutorialFiles stage="images" />
+      <p><Text k="images.code" /></p>
+      <Code syntax="mdx" language="docs/Introduction.mdx" value={imageCode} />
+      <p><Text k="images.options" /></p>
+      <p><Text k="images.result" /></p>
     </Section>
     <Continue />
   </main>

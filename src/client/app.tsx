@@ -503,24 +503,22 @@ function App() {
               </div>
             )}
           </div>
-          <nav className="lab-spaces" aria-label={labels.spaces}>
-            {!!documents.length && (
+          {!!documents.length && !!components.length && (
+            <nav className="lab-spaces" aria-label={labels.spaces}>
               <a
                 href={href(lastDocument.current)}
                 aria-current={!playground ? 'page' : undefined}
               >
                 {labels.documentation}
               </a>
-            )}
-            {!!components.length && (
               <a
                 href={href(lastExample.current, lastExampleName.current)}
                 aria-current={playground ? 'page' : undefined}
               >
                 {labels.playground}
               </a>
-            )}
-          </nav>
+            </nav>
+          )}
           <div className="lab-search">
             <Icon name="search" />
             <input

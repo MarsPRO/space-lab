@@ -1,0 +1,32 @@
+export const meta = { title: {{snippet:php.title|json}}, order: 0 }
+
+# {{snippet:php.heading|text}}
+
+{{snippet:php.intro|text}}
+
+## POST /api/requests
+
+{{snippet:php.auth|text}}
+
+| {{snippet:php.field|text}} | {{snippet:php.required|text}} | {{snippet:php.meaning|text}} |
+| --- | --- | --- |
+| `name` | {{snippet:php.yes|text}} | {{snippet:php.name|text}} |
+| `email` | {{snippet:php.yes|text}} | {{snippet:php.email|text}} |
+
+### {{snippet:php.request|text}}
+
+```json
+{ "name": "Alex", "email": "alex@example.com" }
+```
+
+### {{snippet:php.response|text}}
+
+```json
+{ "id": 42, "status": "created" }
+```
+
+### {{snippet:php.errors|text}}
+
+- `201` — {{snippet:php.created|text}}
+- `422` — {{snippet:php.invalid|text}}
+- `401` — {{snippet:php.unauthorized|text}}

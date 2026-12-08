@@ -19,6 +19,8 @@ export default defineConfig({
   sectionOrder: [
     'Начало работы',
     'Get started',
+    'Создание документации',
+    'Writing documentation',
     'React',
     'HTML и JavaScript',
     'HTML and JavaScript',

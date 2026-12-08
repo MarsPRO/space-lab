@@ -1,0 +1,54 @@
+import { Document, Text, PageHeader, Section, TOC, Continue } from '../components/structure';
+import { TutorialFiles } from '../components/tutorial-visuals';
+
+export const meta = { id: 'doc:docs--guide--documentation-workflow', order: 3, status: 'complete' };
+
+<Document page="documentation-workflow">
+  <PageHeader eyebrow={<Text k="eyebrow" />} title={<Text k="heading" />} lead={<Text k="description" />} />
+  <TOC>
+    <a href="#workflow"><Text k="flow.heading" /></a>
+    <a href="#files"><Text k="files.heading" /></a>
+  </TOC>
+  <main>
+    <Section id="workflow" title={<Text k="flow.heading" />}>
+      <figure className="sl-doc-flow">
+        <figcaption><Text k="flow.caption" /></figcaption>
+        <ol>
+          <li>
+            <strong><Text k="flow.source" /></strong>
+            <code>docs/*.mdx</code>
+            <span><Text k="flow.sourceBody" /></span>
+          </li>
+          <li>
+            <strong>Space Lab</strong>
+            <code>space-lab.config.mjs</code>
+            <span><Text k="flow.engineBody" /></span>
+          </li>
+          <li>
+            <strong><Text k="flow.site" /></strong>
+            <span><Text k="flow.siteBody" /></span>
+          </li>
+        </ol>
+      </figure>
+      <dl>
+        <dt><code>npm run docs:dev</code></dt>
+        <dd><Text k="flow.dev" /></dd>
+        <dt><code>npm run docs:build</code></dt>
+        <dd><Text k="flow.build" /></dd>
+      </dl>
+    </Section>
+    <Section id="files" title={<Text k="files.heading" />}>
+      <p><Text k="files.body" /></p>
+      <TutorialFiles />
+      <dl>
+        <dt><code>space-lab.config.mjs</code></dt>
+        <dd><Text k="files.config" /></dd>
+        <dt><code>docs/Introduction.mdx</code></dt>
+        <dd><Text k="files.page" /></dd>
+        <dt><code>space-lab-docs/</code></dt>
+        <dd><Text k="files.output" /></dd>
+      </dl>
+    </Section>
+    <Continue />
+  </main>
+</Document>

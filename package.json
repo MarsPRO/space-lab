@@ -1,6 +1,6 @@
 {
   "name": "@marspro/space-lab",
-  "version": "1.3.0",
+  "version": "1.4.0",
   "description": "Движок для создания документации, каталогов компонентов и интерактивных примеров",
   "type": "module",
   "license": "MIT",

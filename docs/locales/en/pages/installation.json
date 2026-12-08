@@ -17,5 +17,5 @@
   "scripts.build": "Builds the site for publication. Run it with `npm run docs:build`.",
   "scripts.output": "The output folder for the built site. This example uses `space-lab-docs/`; your source pages stay where they are.",
   "scripts.custom": "To choose another name, replace `space-lab-docs` in `docs:build`, for example with `my-project-docs`. Without `--output-dir`, the default is `space-lab-docs/`.",
-  "scripts.git": "Save `package.json` and `package-lock.json` in Git. Add `node_modules/` and your chosen output folder to `.gitignore`. The package is installed; next we will create the configuration and the first page."
+  "scripts.git": "Save `package.json` and `package-lock.json` in Git. Add `node_modules/` and your chosen output folder to `.gitignore`. The package is installed. In “Writing documentation”, we will start with a diagram of how the site works, then create the configuration and first page."
 }

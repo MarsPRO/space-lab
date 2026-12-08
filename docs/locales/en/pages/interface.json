@@ -4,7 +4,7 @@
   "heading": "Interface",
   "description": "A guide to navigation and playground tools. The icons below are the same ones used in the application, with the purpose of each control alongside it.",
   "navigation.heading": "Documentation and playground",
-  "navigation.spaces": "Two sections appear above search. “Documentation” opens text pages; “Playground” opens components and their examples. The left menu changes with the section. Sites with text pages only have no playground section.",
+  "navigation.spaces": "When both text pages and examples are available, a switch appears above search. “Documentation” opens pages; “Playground” opens components and their examples. The left menu changes with the section. The switch is hidden when only pages or only examples are available.",
   "navigation.overview": "Expand a component in the playground. Its “Documentation” item opens the description, API and example overview: the component page. Child items open individual states on the canvas, the area displaying the working example.",
   "common.heading": "Search, settings and theme",
   "common.intro": "These controls are available when reading pages and viewing examples. Hover over an icon button to see its tooltip.",

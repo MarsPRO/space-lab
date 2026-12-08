@@ -1,0 +1,18 @@
+import { defineConfig } from '@marspro/space-lab';
+
+export default defineConfig({
+  name: {{snippet:site.name|json}},
+  version: '1.0.0',
+  content: ['docs/**/*.mdx'],
+  defaultLocale: 'ru',
+  sectionOrder: ['Документация', 'Руководства', 'Documentation', 'Guides'],
+  i18n: {
+    sourceLocale: 'ru',
+    fallbackLocale: 'ru',
+    locales: {
+      ru: { name: 'Русский', dir: 'ltr', status: 'complete', fallback: [] },
+      en: { name: 'English', dir: 'ltr', status: 'draft', fallback: ['ru'] },
+    },
+    documents: { ru: 'docs/ru', en: 'docs/en' },
+  },
+});

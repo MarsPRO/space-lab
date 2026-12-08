@@ -1,0 +1,55 @@
+import { Document, Text, DocLink, PageHeader, Section, TOC, Continue, Code } from '../components/structure';
+import { ChapterFiles, ChapterResult } from '../components/authoring-visuals';
+import pageCode from '../snippets/authoring/blocks-page.txt?raw';
+import noteCode from '../snippets/authoring/blocks-note.txt?raw';
+import sourceCode from '../snippets/authoring/blocks-source.txt?raw';
+import greetingCode from '../snippets/authoring/blocks-code.txt?raw';
+import imageCode from '../snippets/tutorials/image.txt?raw';
+
+export const meta = { id: 'doc:docs--guide--blocks', aliases: ['demo--guide--blocks'], order: 6, status: 'complete' };
+
+<Document page="blocks">
+  <PageHeader eyebrow={<Text k="eyebrow" />} title={<Text k="heading" />} lead={<Text k="description" />} />
+  <TOC>
+    <a href="#create"><Text k="create.heading" /></a>
+    <a href="#note"><Text k="note.heading" /></a>
+    <a href="#source"><Text k="source.heading" /></a>
+    <a href="#image"><Text k="image.heading" /></a>
+    <a href="#check"><Text k="check.heading" /></a>
+    <a href="#result"><Text k="result.heading" /></a>
+  </TOC>
+  <main>
+    <Section id="create" title={<Text k="create.heading" />}>
+      <p><Text k="create.body" /></p>
+      <ChapterFiles kind="blocks" />
+      <Code value={pageCode} syntax="mdx" language="docs/Layout.mdx" />
+      <p><Text k="create.result" /></p>
+    </Section>
+    <Section id="note" title={<Text k="note.heading" />}>
+      <p><Text k="note.body" /></p>
+      <Code value={noteCode} syntax="mdx" language="docs/Layout.mdx" />
+      <p><Text k="note.props" /></p>
+    </Section>
+    <Section id="source" title={<Text k="source.heading" />}>
+      <p><Text k="source.body" /></p>
+      <Code value={greetingCode} syntax="javascript" language="docs/examples/greeting.js" />
+      <p><Text k="source.import" /></p>
+      <Code value={sourceCode} syntax="mdx" language="docs/Layout.mdx" />
+      <p><Text k="source.props" /></p>
+    </Section>
+    <Section id="image" title={<Text k="image.heading" />}>
+      <p><Text k="image.body" /></p>
+      <DocLink page="writing-docs" anchor="images" className="sl-inline-link"><Text k="image.link" /></DocLink>
+      <Code value={imageCode} syntax="mdx" language="docs/Layout.mdx" />
+      <p><Text k="image.props" /></p>
+    </Section>
+    <Section id="check" title={<Text k="check.heading" />}>
+      <p><Text k="check.body" /></p>
+    </Section>
+    <Section id="result" title={<Text k="result.heading" />}>
+      <p><Text k="result.body" /></p>
+      <ChapterResult kind="blocks" />
+    </Section>
+    <Continue />
+  </main>
+</Document>

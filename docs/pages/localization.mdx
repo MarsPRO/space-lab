@@ -1,0 +1,93 @@
+import { Document, Text, PageHeader, Section, TOC, Continue, Code } from '../components/structure';
+import { ChapterFiles, ChapterResult } from '../components/authoring-visuals';
+import ruCode from '../snippets/authoring/translation-ru.txt?raw';
+import enCode from '../snippets/authoring/translation-en.txt?raw';
+import configCode from '../snippets/authoring/translation-config.txt?raw';
+import checkCode from '../snippets/authoring/translation-check.txt?raw';
+import strictCode from '../snippets/authoring/translation-strict.txt?raw';
+import sharedConfig from '../snippets/authoring/shared-config.txt?raw';
+import sharedPage from '../snippets/authoring/shared-page.txt?raw';
+import sharedComponent from '../snippets/authoring/shared-component.txt?raw';
+import sharedRu from '../snippets/authoring/shared-ru.txt?raw';
+import sharedEn from '../snippets/authoring/shared-en.txt?raw';
+
+export const meta = { id: 'doc:docs--guide--localization', order: 8, status: 'complete' };
+
+<Document page="localization">
+  <PageHeader eyebrow={<Text k="eyebrow" />} title={<Text k="heading" />} lead={<Text k="description" />} />
+  <TOC>
+    <a href="#folders"><Text k="folders.heading" /></a>
+    <a href="#source"><Text k="source.heading" /></a>
+    <a href="#translate"><Text k="translate.heading" /></a>
+    <a href="#config"><Text k="config.heading" /></a>
+    <a href="#check"><Text k="check.heading" /></a>
+    <a href="#finish"><Text k="finish.heading" /></a>
+    <a href="#shared"><Text k="shared.heading" /></a>
+    <a href="#extra"><Text k="extra.heading" /></a>
+    <a href="#result"><Text k="result.heading" /></a>
+  </TOC>
+  <main>
+    <Section id="folders" title={<Text k="folders.heading" />}>
+      <p><Text k="folders.body" /></p>
+      <ChapterFiles kind="localization" />
+      <p><Text k="folders.paths" /></p>
+      <p><Text k="folders.other" /></p>
+    </Section>
+    <Section id="source" title={<Text k="source.heading" />}>
+      <p><Text k="source.body" /></p>
+      <Code value={ruCode} syntax="mdx" language="docs/ru/Introduction.mdx" />
+      <p><Text k="source.ids" /></p>
+    </Section>
+    <Section id="translate" title={<Text k="translate.heading" />}>
+      <p><Text k="translate.body" /></p>
+      <Code value={enCode} syntax="mdx" language="docs/en/Introduction.mdx" />
+      <p><Text k="translate.links" /></p>
+    </Section>
+    <Section id="config" title={<Text k="config.heading" />}>
+      <p><Text k="config.body" /></p>
+      <Code value={configCode} syntax="javascript" language="space-lab.config.mjs" />
+      <p><Text k="config.source" /></p>
+      <p><Text k="config.status" /></p>
+      <p><Text k="config.groups" /></p>
+    </Section>
+    <Section id="check" title={<Text k="check.heading" />}>
+      <p><Text k="check.body" /></p>
+      <Code value={checkCode} syntax="bash" language="Terminal" />
+      <p><Text k="check.browser" /></p>
+    </Section>
+    <Section id="finish" title={<Text k="finish.heading" />}>
+      <p><Text k="finish.body" /></p>
+      <Code value={strictCode} syntax="bash" language="Terminal" />
+      <p><Text k="finish.limit" /></p>
+    </Section>
+    <Section id="shared" title={<Text k="shared.heading" />}>
+      <p><Text k="shared.body" /></p>
+      <h3><Text k="shared.filesHeading" /></h3>
+      <p><Text k="shared.files" /></p>
+      <ChapterFiles kind="shared" />
+      <Code value={sharedRu} syntax="json" language="docs/locales/ru/Introduction.json" />
+      <Code value={sharedEn} syntax="json" language="docs/locales/en/Introduction.json" />
+      <p><Text k="shared.keys" /></p>
+      <h3><Text k="shared.pageHeading" /></h3>
+      <p><Text k="shared.page" /></p>
+      <Code value={sharedComponent} syntax="jsx" language="docs/components/Overview.jsx" />
+      <p><Text k="shared.render" /></p>
+      <Code value={sharedPage} syntax="mdx" language="docs/pages/Introduction.mdx" />
+      <p><Text k="shared.locale" /></p>
+      <h3><Text k="shared.configHeading" /></h3>
+      <p><Text k="shared.config" /></p>
+      <Code value={sharedConfig} syntax="javascript" language="space-lab.config.mjs" />
+      <h3><Text k="shared.checkHeading" /></h3>
+      <p><Text k="shared.check" /></p>
+      <p><Text k="shared.more" /></p>
+    </Section>
+    <Section id="extra" title={<Text k="extra.heading" />}>
+      <p><Text k="extra.body" /></p>
+    </Section>
+    <Section id="result" title={<Text k="result.heading" />}>
+      <p><Text k="result.body" /></p>
+      <ChapterResult kind="localization" />
+    </Section>
+    <Continue />
+  </main>
+</Document>

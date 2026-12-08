@@ -1,0 +1,2 @@
+npx space-lab check-i18n --strict --json
+npm run docs:build

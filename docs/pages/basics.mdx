@@ -1,0 +1,67 @@
+import { Document, Text, DocLink, PageHeader, Section, TOC, Continue, Code } from '../components/structure';
+import content from '../snippets/tutorials/navigation-content.txt?raw';
+import page from '../snippets/tutorials/navigation-page.txt?raw';
+import config from '../snippets/tutorials/navigation-config.txt?raw';
+import links from '../snippets/tutorials/navigation-links.txt?raw';
+import identity from '../snippets/tutorials/navigation-id.txt?raw';
+import { TutorialFiles } from '../components/tutorial-visuals';
+
+export const meta = { id: 'doc:docs--guide--basics', aliases: ['demo--guide--basics'], order: 5, status: 'complete' };
+
+<Document page="basics">
+  <PageHeader eyebrow={<Text k="eyebrow" />} title={<Text k="heading" />} lead={<Text k="description" />} />
+  <TOC>
+    <a href="#doc-0"><Text k="files.heading" /></a>
+    <a href="#doc-1"><Text k="menu.heading" /></a>
+    <a href="#doc-2"><Text k="links.heading" /></a>
+    <a href="#doc-4"><Text k="check.heading" /></a>
+    <a href="#doc-3"><Text k="ids.heading" /></a>
+  </TOC>
+  <main>
+    <p><Text k="before" /></p>
+    <DocLink page="writing-docs" className="sl-inline-link"><Text k="firstLesson" /></DocLink>
+    <Section id="doc-0" title={<Text k="files.heading" />}>
+      <p><Text k="files.body" /></p>
+      <Code syntax="mdx" language="docs/Usage.mdx" value={page} />
+      <p><Text k="files.result" /></p>
+      <TutorialFiles stage="navigation" />
+    </Section>
+    <Section id="doc-1" title={<Text k="menu.heading" />}>
+      <p><Text k="menu.body" /></p>
+      <dl>
+        <dt><code>title</code></dt><dd><Text k="menu.title" /></dd>
+        <dt><code>order</code></dt><dd><Text k="menu.order" /></dd>
+      </dl>
+      <p><Text k="menu.groups" /></p>
+      <Code syntax="javascript" language="space-lab.config.mjs" value={config} />
+      <p><Text k="menu.result" /></p>
+      <h3><Text k="files.formatsHeading" /></h3>
+      <p><Text k="files.formats" /></p>
+      <p><Text k="files.both" /></p>
+      <Code syntax="javascript" language="space-lab.config.mjs" value={content} />
+      <p><Text k="files.note" /></p>
+    </Section>
+    <Section id="doc-2" title={<Text k="links.heading" />}>
+      <p><Text k="links.body" /></p>
+      <Code syntax="markdown" language="docs/Introduction.mdx" value={links} />
+      <p><Text k="links.explain" /></p>
+      <p><Text k="links.anchor" /></p>
+      <p><Text k="links.external" /></p>
+    </Section>
+    <Section id="doc-4" title={<Text k="check.heading" />}>
+      <ol>
+        <li><Text k="check.menu" /></li>
+        <li><Text k="check.links" /></li>
+        <li><Text k="check.address" /></li>
+        <li><Text k="check.build" /></li>
+      </ol>
+    </Section>
+    <Section id="doc-3" title={<Text k="ids.heading" />}>
+      <p><Text k="ids.body" /></p>
+      <Code syntax="javascript" language="docs/Usage.mdx" value={identity} />
+      <p><Text k="ids.rules" /></p>
+      <p><Text k="ids.paths" /></p>
+    </Section>
+    <Continue />
+  </main>
+</Document>

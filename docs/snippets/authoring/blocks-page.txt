@@ -1,0 +1,17 @@
+export const meta = { title: {{snippet:blocks.title|json}}, order: 2 }
+
+# {{snippet:blocks.heading|text}}
+
+{{snippet:blocks.intro|text}}
+
+## {{snippet:blocks.stepsHeading|text}}
+
+1. {{snippet:blocks.stepOne|text}}
+2. {{snippet:blocks.stepTwo|text}}
+
+| {{snippet:blocks.tableParameter|text}} | {{snippet:blocks.tableMeaning|text}} |
+| --- | --- |
+| `name` | {{snippet:blocks.tableName|text}} |
+| `content` | {{snippet:blocks.tableContent|text}} |
+
+[{{snippet:second.back|text}}](./Introduction.mdx)

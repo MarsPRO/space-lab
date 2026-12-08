@@ -245,6 +245,22 @@
 .lab-document img {
   max-width: 100%;
 }
+.lab-doc-image {
+  margin: 24px 0;
+}
+.lab-doc-image img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border: 1px solid var(--lab-line);
+  border-radius: 8px;
+}
+.lab-doc-image figcaption {
+  margin-top: 10px;
+  color: var(--lab-muted);
+  font-size: 13px;
+  line-height: 1.6;
+}
 .lab-document table {
   border-collapse: collapse;
   font-size: 13px;

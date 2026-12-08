@@ -121,3 +121,33 @@ export function Note({
 export function Columns({ children }: { children: ReactNode }) {
   return <div className="lab-doc-columns">{children}</div>;
 }
+
+export function Image({
+  src,
+  alt,
+  caption,
+  width,
+  height,
+}: {
+  src: string;
+  alt: Text;
+  caption?: Text;
+  width?: number;
+  height?: number;
+}) {
+  const locale = useLocale(),
+    text = useText();
+  return (
+    <figure className="lab-doc-image">
+      <img
+        src={src}
+        alt={text(alt, locale)}
+        width={width}
+        height={height}
+        loading="lazy"
+        decoding="async"
+      />
+      {caption && <figcaption>{text(caption, locale)}</figcaption>}
+    </figure>
+  );
+}

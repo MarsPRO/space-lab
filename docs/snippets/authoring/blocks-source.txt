@@ -1,0 +1,4 @@
+import { Source } from '@marspro/space-lab/react';
+import exampleCode from './examples/greeting.js?raw';
+
+<Source code={exampleCode} language="javascript" />

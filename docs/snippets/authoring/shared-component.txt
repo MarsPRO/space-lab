@@ -1,0 +1,16 @@
+import { useLocale } from '@marspro/space-lab/react';
+import ru from '../locales/ru/Introduction.json';
+import en from '../locales/en/Introduction.json';
+
+const catalogs = { ru, en };
+
+export function Overview() {
+  const locale = useLocale();
+  const messages = catalogs[locale] ?? ru;
+  return (
+    <>
+      <h1>{messages.heading}</h1>
+      <p>{messages.body}</p>
+    </>
+  );
+}

@@ -1,0 +1,54 @@
+import { Document, Text, DocLink, PageHeader, Section, TOC, Continue, Code } from '../components/structure';
+import { ChapterFiles, ChapterResult } from '../components/authoring-visuals';
+import configCode from '../snippets/authoring/php-config.txt?raw';
+import pageCode from '../snippets/authoring/php-page.txt?raw';
+import sourceCode from '../snippets/authoring/php-source.txt?raw';
+import phpCode from '../snippets/authoring/php-code.txt?raw';
+
+export const meta = { id: 'doc:docs--guide--php', aliases: ['demo--guide--php'], order: 7, status: 'complete' };
+
+<Document page="php">
+  <PageHeader eyebrow={<Text k="eyebrow" />} title={<Text k="heading" />} lead={<Text k="description" />} />
+  <TOC>
+    <a href="#prepare"><Text k="prepare.heading" /></a>
+    <a href="#endpoint"><Text k="page.heading" /></a>
+    <a href="#code"><Text k="code.heading" /></a>
+    <a href="#visual"><Text k="visual.heading" /></a>
+    <a href="#check"><Text k="check.heading" /></a>
+    <a href="#result"><Text k="result.heading" /></a>
+  </TOC>
+  <main>
+    <Section id="prepare" title={<Text k="prepare.heading" />}>
+      <p><Text k="prepare.body" /></p>
+      <DocLink page="installation" className="sl-inline-link"><Text k="prepare.link" /></DocLink>
+      <ChapterFiles kind="php" />
+      <p><Text k="prepare.config" /></p>
+      <Code value={configCode} syntax="javascript" language="space-lab.config.mjs" />
+    </Section>
+    <Section id="endpoint" title={<Text k="page.heading" />}>
+      <p><Text k="page.body" /></p>
+      <Code value={pageCode} syntax="mdx" language="manual/Requests.mdx" />
+      <p><Text k="page.explain" /></p>
+    </Section>
+    <Section id="code" title={<Text k="code.heading" />}>
+      <p><Text k="code.body" /></p>
+      <Code value={phpCode} syntax="php" language="manual/examples/create-request.php" />
+      <p><Text k="code.import" /></p>
+      <Code value={sourceCode} syntax="mdx" language="manual/Requests.mdx" />
+      <p><Text k="code.paths" /></p>
+    </Section>
+    <Section id="visual" title={<Text k="visual.heading" />}>
+      <p><Text k="visual.body" /></p>
+      <p><Text k="visual.boundary" /></p>
+    </Section>
+    <Section id="check" title={<Text k="check.heading" />}>
+      <p><Text k="check.body" /></p>
+      <p><Text k="check.data" /></p>
+    </Section>
+    <Section id="result" title={<Text k="result.heading" />}>
+      <p><Text k="result.body" /></p>
+      <ChapterResult kind="php" />
+    </Section>
+    <Continue />
+  </main>
+</Document>

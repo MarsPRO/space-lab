@@ -1,0 +1,16 @@
+import { Note, Columns } from '@marspro/space-lab/react';
+
+<Note title={{snippet:blocks.noteTitle|json}}>
+  {{snippet:blocks.noteBody|text}}
+</Note>
+
+<Columns>
+  <div>
+    <h2>{{snippet:blocks.localHeading|text}}</h2>
+    <p>{{snippet:blocks.localBody|text}}</p>
+  </div>
+  <div>
+    <h2>{{snippet:blocks.buildHeading|text}}</h2>
+    <p>{{snippet:blocks.buildBody|text}}</p>
+  </div>
+</Columns>

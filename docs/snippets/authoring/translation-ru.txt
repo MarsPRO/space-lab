@@ -1,0 +1,12 @@
+export const meta = {
+  id: 'doc:docs--introduction',
+  title: 'Документация/Обзор',
+  order: 0,
+  status: 'complete',
+}
+
+# Мой проект
+
+Описание проекта и инструкции по работе с ним.
+
+[Использование](./Usage.mdx)

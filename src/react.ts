@@ -108,6 +108,7 @@ export {
   Source,
   Note,
   Columns,
+  Image,
 } from './client/blocks.js';
 
 // eslint-disable-next-line @typescript-eslint/naming-convention -- Public React components use PascalCase for JSX.
